@@ -1,0 +1,12 @@
+# Match the first two numbers to your Hopsworks version (see Project Settings)
+hopsworks[python]==5.2.*
+scikit-learn==1.7.2
+pandas
+numpy
+joblib
+requests
+streamlit
+python-dotenv
+altair
+matplotlib
+seaborn
